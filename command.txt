@@ -6,6 +6,7 @@ git add .
 
 #every time you commit
 git commit -m "first commit"
+
 git branch -M main
 git remote add origin https://github.com/masudmonzurul/my-first-github.git
 git push -u origin main
